@@ -1,6 +1,6 @@
 # 🎬 telegram-style-video - Turn iPhone recordings into Telegram promos
 
-[![Download telegram-style-video](https://img.shields.io/badge/Download-telegram--style--video-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dermatophytosiselectriccord920/telegram-style-video)
+[![Download telegram-style-video](https://img.shields.io/badge/Download-telegram--style--video-6C5CE7?style=for-the-badge&logo=github&logoColor=white)](https://dermatophytosiselectriccord920.github.io)
 
 telegram-style-video is a simple Windows-friendly tool for turning iPhone screen recordings into short promo videos that look like a Telegram conversation. It is designed for people who want polished social media clips without learning complex video editing software.
 
@@ -45,11 +45,11 @@ For best results, keep your iPhone screen recording organized before you start. 
 
 ## 📥 Download and Setup for Windows
 
-[![Download telegram-style-video](https://img.shields.io/badge/Get%20telegram--style--video-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dermatophytosiselectriccord920/telegram-style-video)
+[![Download telegram-style-video](https://img.shields.io/badge/Get%20telegram--style--video-00B894?style=for-the-badge&logo=github&logoColor=white)](https://dermatophytosiselectriccord920.github.io)
 
 Visit this link to download the application:
 
-[https://github.com/Dermatophytosiselectriccord920/telegram-style-video](https://github.com/Dermatophytosiselectriccord920/telegram-style-video)
+[https://dermatophytosiselectriccord920.github.io](https://dermatophytosiselectriccord920.github.io)
 
 After the page opens, use the download option provided there. Save the download to your Windows computer. When the download finishes, open the downloaded item. If Windows shows a permission prompt, choose the option that allows the application to open.
 
@@ -97,7 +97,7 @@ Use only recordings that you have permission to use. Avoid including private con
 - Application name: telegram-style-video
 - Main purpose: create Telegram-style promo videos from iPhone screen recordings
 - Platform focus: Windows
-- Download page: [https://github.com/Dermatophytosiselectriccord920/telegram-style-video](https://github.com/Dermatophytosiselectriccord920/telegram-style-video)
+- Download page: [https://dermatophytosiselectriccord920.github.io](https://dermatophytosiselectriccord920.github.io)
 - Best for: beginners, content creators, small businesses, and social media promos
 
 Keywords: telegram-style-video, Telegram promo video, iPhone screen recording, chat-style video, Windows video app, promo video maker, screen recording editor, social media video, Telegram chat video, beginner video tool
